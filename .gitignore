@@ -1,0 +1,19 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Generated Go mobile AAR (rebuilt automatically in CI or via scripts/build_go_core)
+app/libs/*.aar
+app/libs/*.jar
